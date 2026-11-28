@@ -1,0 +1,319 @@
+[
+  {
+    "id": "overview",
+    "title": "Executive Overview",
+    "heading": "A closer look at opportunity.",
+    "description": "Explore the recruitment landscape across three observed DIU Job Utsob events.",
+    "metrics": [
+      [
+        "Job_Listings",
+        "Total job listings"
+      ],
+      [
+        "Known_Exact_Vacancies",
+        "Known exact vacancies"
+      ],
+      [
+        "CSE_Listings",
+        "CSE opportunities"
+      ],
+      [
+        "Early_Career_Listings",
+        "Early-career listings"
+      ],
+      [
+        "Internship_Listings",
+        "Dedicated internships"
+      ]
+    ],
+    "dimension": "Year",
+    "chartMetric": "Job_Listings",
+    "chartTitle": "Recruitment across events",
+    "tables": [
+      "historical_recruitment_overview"
+    ]
+  },
+  {
+    "id": "employers",
+    "title": "Employer Intelligence",
+    "heading": "The organizations behind opportunity.",
+    "description": "Explore employer participation, recurring organizations and historical recruitment patterns.",
+    "metrics": [
+      [
+        "Job_Listings",
+        "Job listings"
+      ],
+      [
+        "Known_Exact_Vacancies",
+        "Known exact vacancies"
+      ],
+      [
+        "Exact_Vacancy_Listings",
+        "Listings with exact vacancies"
+      ],
+      [
+        "Vacancy_Source_Listings",
+        "Vacancy source listings"
+      ]
+    ],
+    "dimension": "Year",
+    "chartMetric": "Job_Listings",
+    "chartTitle": "Recruitment by observed event",
+    "tables": [
+      "historical_employer_participation"
+    ]
+  },
+  {
+    "id": "industries",
+    "title": "Industry Analytics",
+    "heading": "Where industries meet talent.",
+    "description": "Understand sector composition and cross-industry recruitment opportunities.",
+    "metrics": [
+      [
+        "Job_Listings",
+        "Industry job listings"
+      ],
+      [
+        "CSE_Listings",
+        "CSE-related listings"
+      ],
+      [
+        "Known_Exact_Vacancies",
+        "Known exact vacancies"
+      ],
+      [
+        "Early_Career_Listings",
+        "Early-career listings"
+      ]
+    ],
+    "dimension": "Industry_Sector_ID_Final",
+    "chartMetric": "Job_Listings",
+    "chartTitle": "Industry recruitment composition",
+    "tables": [
+      "industry_listing_distribution"
+    ]
+  },
+  {
+    "id": "careers",
+    "title": "Career Intelligence",
+    "heading": "Explore the career landscape.",
+    "description": "Compare primary career assignments and observed recruitment demand.",
+    "metrics": [
+      [
+        "Job_Listings",
+        "Career listings"
+      ],
+      [
+        "Four_Focus_Career_Listings",
+        "Four focus career listings"
+      ],
+      [
+        "Dedicated_Computing_Listings",
+        "Dedicated computing"
+      ],
+      [
+        "Early_Career_Listings",
+        "Early-career listings"
+      ]
+    ],
+    "dimension": "Career_Category_ID_Final",
+    "chartMetric": "Job_Listings",
+    "chartTitle": "Primary career distribution",
+    "tables": [
+      "primary_career_listing_distribution"
+    ]
+  },
+  {
+    "id": "cse",
+    "title": "CSE Opportunities",
+    "heading": "Beyond the technology sector.",
+    "description": "Discover computing-related recruitment across different industries.",
+    "metrics": [
+      [
+        "CSE_Listings",
+        "CSE opportunities"
+      ],
+      [
+        "Dedicated_Computing_Listings",
+        "Dedicated computing"
+      ],
+      [
+        "High_Confidence_CSE_Listings",
+        "High-confidence signals"
+      ],
+      [
+        "CSE_Early_Career_Listings",
+        "Early-career CSE listings"
+      ]
+    ],
+    "dimension": "Year",
+    "chartMetric": "CSE_Listings",
+    "chartTitle": "CSE opportunities by event",
+    "tables": [
+      "cse_opportunities_by_year"
+    ]
+  },
+  {
+    "id": "focus_careers",
+    "title": "Focus Career Explorer",
+    "heading": "Four paths. Different possibilities.",
+    "description": "Compare Software Engineering, SQA, Data Analytics and AI/ML career signals.",
+    "metrics": [
+      [
+        "Software_Listings",
+        "Software Engineering"
+      ],
+      [
+        "SQA_Listings",
+        "Software Quality Assurance"
+      ],
+      [
+        "Data_Analytics_Listings",
+        "Data Analytics & BI"
+      ],
+      [
+        "AI_ML_Listings",
+        "AI & Machine Learning"
+      ],
+      [
+        "Four_Focus_Career_Listings",
+        "Unique focus listings"
+      ]
+    ],
+    "dimension": "Year",
+    "chartMetric": "Four_Focus_Career_Listings",
+    "chartTitle": "Unique focus career listings by event",
+    "tables": [
+      "focus_career_comparison"
+    ]
+  },
+  {
+    "id": "early_career",
+    "title": "Graduate Opportunities",
+    "heading": "Make the first career move.",
+    "description": "Explore internship, trainee, junior and fresher eligibility evidence.",
+    "metrics": [
+      [
+        "Early_Career_Listings",
+        "Early-career listings"
+      ],
+      [
+        "Internship_Listings",
+        "Dedicated internships"
+      ],
+      [
+        "Trainee_Listings",
+        "Dedicated trainee listings"
+      ],
+      [
+        "Junior_Entry_Listings",
+        "Junior / entry-level"
+      ],
+      [
+        "Strong_Fresher_Listings",
+        "Strong fresher evidence"
+      ]
+    ],
+    "dimension": "Year",
+    "chartMetric": "Early_Career_Listings",
+    "chartTitle": "Early-career listings by event",
+    "tables": [
+      "early_career_opportunities",
+      "career_level_listing_distribution"
+    ]
+  },
+  {
+    "id": "salary",
+    "title": "Compensation Analytics",
+    "heading": "Understanding salary evidence.",
+    "description": "Compare salary disclosure and evidence coverage. Unknown payment periods require careful interpretation.",
+    "metrics": [
+      [
+        "Salary_Source_Listings",
+        "Salary source listings"
+      ],
+      [
+        "Numeric_Salary_Listings",
+        "Numeric salary listings"
+      ],
+      [
+        "Assumption_Comparable_Salary_Listings",
+        "Assumption-comparable"
+      ],
+      [
+        "Strict_Monthly_Salary_Listings",
+        "Explicit monthly salaries"
+      ],
+      [
+        "Numeric_Salary_Disclosure_Percentage",
+        "Salary disclosure rate"
+      ]
+    ],
+    "dimension": "Year",
+    "chartMetric": "Numeric_Salary_Listings",
+    "chartTitle": "Numeric salary disclosure by event",
+    "tables": [
+      "salary_disclosure_coverage"
+    ]
+  },
+  {
+    "id": "vacancies",
+    "title": "Recruitment Concentration",
+    "heading": "Not all vacancies are distributed equally.",
+    "description": "Explore advertised vacancy evidence and recruitment concentration.",
+    "metrics": [
+      [
+        "Known_Exact_Vacancies",
+        "Known exact vacancies"
+      ],
+      [
+        "Known_Minimum_Vacancies",
+        "Known minimum vacancies"
+      ],
+      [
+        "Exact_Vacancy_Listings",
+        "Exact vacancy listings"
+      ],
+      [
+        "Exact_Vacancy_Coverage_Percentage",
+        "Exact vacancy coverage"
+      ]
+    ],
+    "dimension": "Year",
+    "chartMetric": "Known_Exact_Vacancies",
+    "chartTitle": "Known exact vacancies by event",
+    "tables": [
+      "vacancy_evidence_by_year"
+    ]
+  },
+  {
+    "id": "quality",
+    "title": "Research & Data Quality",
+    "heading": "Transparency behind every number.",
+    "description": "Understand source coverage, classification confidence and research limitations.",
+    "metrics": [
+      [
+        "Job_Listings",
+        "Integrated listings"
+      ],
+      [
+        "Vacancy_Source_Listings",
+        "Vacancy source coverage"
+      ],
+      [
+        "Salary_Source_Listings",
+        "Salary source coverage"
+      ],
+      [
+        "Experience_Source_Listings",
+        "Experience source coverage"
+      ]
+    ],
+    "dimension": "Year",
+    "chartMetric": "Job_Listings",
+    "chartTitle": "Observed source records by event",
+    "tables": [
+      "source_availability"
+    ]
+  }
+]

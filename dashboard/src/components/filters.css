@@ -1,0 +1,116 @@
+.global-filters {
+    background: var(--canvas);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 20px;
+    margin-bottom: 24px;
+}
+
+.global-filter-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.global-filter-heading > span {
+    display: flex;
+    gap: 9px;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 650;
+    color: var(--ink);
+}
+
+.global-filter-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.global-filter-grid label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.global-filter-grid label > span {
+    color: var(--secondary);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.global-filter-grid select {
+    width: 100%;
+    min-height: 43px;
+    border: 1px solid var(--border);
+    background: var(--page);
+    border-radius: 11px;
+    color: var(--ink);
+    padding: 10px 12px;
+    font-size: 12px;
+    transition:
+        background var(--motion),
+        border-color var(--motion),
+        box-shadow var(--motion);
+}
+
+.global-filter-grid select:hover {
+    background: var(--tint-blue);
+    border-color: #B9C8FF;
+}
+
+.global-filter-grid select:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+}
+
+.reset-filters {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 13px;
+    border-radius: 10px;
+    background: var(--tint-blue);
+    border: 0;
+    color: #3556D8;
+    font-size: 11px;
+    font-weight: 600;
+    transition: transform var(--motion) var(--ease);
+}
+
+.reset-filters:not(:disabled):hover {
+    transform: translateY(-2px);
+}
+
+.reset-filters:not(:disabled):active {
+    transform: scale(.96);
+}
+
+.reset-filters:disabled {
+    opacity: .45;
+}
+
+.filter-selection-note {
+    color: var(--secondary);
+    font-size: 11px;
+    margin-top: 14px;
+}
+
+@media (max-width: 1100px) {
+    .global-filter-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .global-filter-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .global-filters {
+        padding: 16px;
+    }
+}

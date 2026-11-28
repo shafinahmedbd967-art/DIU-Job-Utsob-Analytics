@@ -1,0 +1,30 @@
+:root {
+    color-scheme: light;
+
+    --page: #F7F9FC;
+    --canvas: #FFFFFF;
+
+    --tint-blue: #EEF4FF;
+    --tint-mint: #EEF8F4;
+    --tint-pearl: #F6F4FF;
+    --tint-sand: #FFF8EF;
+
+    --ink: #172033;
+    --secondary: #51607A;
+    --muted: #7B879C;
+
+    --border: #E6EBF2;
+
+    --primary: #4C6FFF;
+    --primary-hover: #3F60EB;
+    --teal: #18A999;
+    --violet: #8B5CF6;
+
+    --radius: 20px;
+    --button-radius: 14px;
+    --motion: 220ms;
+    --motion-slow: 320ms;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+    --font: Inter, Manrope, system-ui, sans-serif;
+}

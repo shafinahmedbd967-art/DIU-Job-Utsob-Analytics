@@ -1,0 +1,15 @@
+Metric,Definition,Interpretation
+Job_Listings,Count of historical listing records,Not the number of advertised vacancies
+Participating_Employers,Unique canonical participating organizations,Non-additive across years
+Known_Exact_Vacancies,Sum of validated exact advertised vacancy counts,Unavailable source remains missing
+Known_Minimum_Vacancies,Known exact vacancies and supported lower bounds,Not a complete vacancy total
+CSE_Listings,Computing-related title signals,Does not establish degree eligibility
+Early_Career_Listings,Early-career title signals,Does not establish fresher eligibility
+Software_Listings,Primary or additional software career signals,May overlap other careers
+SQA_Listings,Primary or additional SQA career signals,May overlap other careers
+Data_Analytics_Listings,Primary or additional data analytics signals,May overlap other careers
+AI_ML_Listings,Primary or additional AI and ML signals,May overlap other careers
+Numeric_Salary_Listings,Listings containing numeric salary information,Not necessarily monthly compensation
+Disclosure_Percentage,Numeric salary listings divided by salary-source listings,Unavailable when the denominator is absent
+Share_Percentage,Category listing count divided by pooled listings,Uses released category groupings
+N/A,"Unavailable, unsupported or unpublished",Must not be interpreted as zero

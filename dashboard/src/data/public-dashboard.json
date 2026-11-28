@@ -1,0 +1,1301 @@
+{
+  "metadata": {
+    "project": "DIU Job Utsob Analytics",
+    "version": "1.0.0-candidate",
+    "observed_years": [
+      2023,
+      2024,
+      2026
+    ],
+    "publication_approved": false,
+    "scope": "Curated aggregate portfolio candidate",
+    "minimum_marginal_group_size": 5
+  },
+  "pooled": {
+    "Job_Listings": 1076,
+    "CSE_Listings": 238,
+    "Dedicated_Computing_Listings": 234,
+    "High_Confidence_CSE_Listings": 196,
+    "Early_Career_Listings": 222,
+    "CSE_Early_Career_Listings": 54,
+    "Software_Listings": 132,
+    "SQA_Listings": 21,
+    "Data_Analytics_Listings": 11,
+    "AI_ML_Listings": 11,
+    "Three_Target_Career_Listings": 42,
+    "Four_Focus_Career_Listings": 172,
+    "Internship_Listings": 107,
+    "Trainee_Listings": 41,
+    "Junior_Entry_Listings": 55,
+    "Vacancy_Source_Listings": 624,
+    "Salary_Source_Listings": 624,
+    "Experience_Source_Listings": 314,
+    "Known_Exact_Vacancies": 3354,
+    "Known_Minimum_Vacancies": 3357,
+    "Exact_Vacancy_Listings": 613,
+    "Minimum_Vacancy_Listings": 614,
+    "Numeric_Salary_Listings": 275,
+    "Assumption_Comparable_Salary_Listings": 267,
+    "Strict_Monthly_Salary_Listings": 6,
+    "Strong_Fresher_Listings": 23,
+    "Potential_Fresher_Listings": 15,
+    "Numeric_Minimum_Experience_Listings": 74,
+    "CSE_Share_Percentage": 22.118959107806692,
+    "Early_Career_Share_Percentage": 20.63197026022305,
+    "CSE_Early_Career_Share_Percentage": 22.689075630252102,
+    "Exact_Vacancy_Coverage_Percentage": 98.23717948717949,
+    "Numeric_Salary_Disclosure_Percentage": 44.07051282051282,
+    "Comparable_Salary_Coverage_Percentage": 42.78846153846153,
+    "Numeric_Experience_Coverage_Percentage": 23.56687898089172,
+    "Strong_Fresher_Evidence_Percentage": 7.32484076433121
+  },
+  "year_rows": [
+    {
+      "Period": "2023",
+      "Job_Listings": 310,
+      "CSE_Listings": 72,
+      "Dedicated_Computing_Listings": 72,
+      "High_Confidence_CSE_Listings": 55,
+      "Early_Career_Listings": 41,
+      "CSE_Early_Career_Listings": 10,
+      "Software_Listings": 49,
+      "SQA_Listings": 3,
+      "Data_Analytics_Listings": 3,
+      "AI_ML_Listings": 0,
+      "Three_Target_Career_Listings": 6,
+      "Four_Focus_Career_Listings": 55,
+      "Internship_Listings": 14,
+      "Trainee_Listings": 9,
+      "Junior_Entry_Listings": 13,
+      "Vacancy_Source_Listings": 310,
+      "Salary_Source_Listings": 310,
+      "Experience_Source_Listings": 0,
+      "Known_Exact_Vacancies": 1925,
+      "Known_Minimum_Vacancies": 1928,
+      "Exact_Vacancy_Listings": 303,
+      "Minimum_Vacancy_Listings": 304,
+      "Numeric_Salary_Listings": 109,
+      "Assumption_Comparable_Salary_Listings": 108,
+      "Strict_Monthly_Salary_Listings": 0,
+      "Strong_Fresher_Listings": null,
+      "Potential_Fresher_Listings": null,
+      "Numeric_Minimum_Experience_Listings": null,
+      "CSE_Share_Percentage": 23.225806451612904,
+      "Early_Career_Share_Percentage": 13.225806451612904,
+      "CSE_Early_Career_Share_Percentage": 13.88888888888889,
+      "Exact_Vacancy_Coverage_Percentage": 97.74193548387096,
+      "Numeric_Salary_Disclosure_Percentage": 35.16129032258065,
+      "Comparable_Salary_Coverage_Percentage": 34.83870967741935,
+      "Numeric_Experience_Coverage_Percentage": null,
+      "Strong_Fresher_Evidence_Percentage": null
+    },
+    {
+      "Period": "2024",
+      "Job_Listings": 452,
+      "CSE_Listings": 99,
+      "Dedicated_Computing_Listings": 98,
+      "High_Confidence_CSE_Listings": 87,
+      "Early_Career_Listings": 91,
+      "CSE_Early_Career_Listings": 19,
+      "Software_Listings": 55,
+      "SQA_Listings": 13,
+      "Data_Analytics_Listings": 3,
+      "AI_ML_Listings": 0,
+      "Three_Target_Career_Listings": 16,
+      "Four_Focus_Career_Listings": 71,
+      "Internship_Listings": 45,
+      "Trainee_Listings": 17,
+      "Junior_Entry_Listings": 19,
+      "Vacancy_Source_Listings": 0,
+      "Salary_Source_Listings": 0,
+      "Experience_Source_Listings": 0,
+      "Known_Exact_Vacancies": null,
+      "Known_Minimum_Vacancies": null,
+      "Exact_Vacancy_Listings": 0,
+      "Minimum_Vacancy_Listings": 0,
+      "Numeric_Salary_Listings": null,
+      "Assumption_Comparable_Salary_Listings": null,
+      "Strict_Monthly_Salary_Listings": null,
+      "Strong_Fresher_Listings": null,
+      "Potential_Fresher_Listings": null,
+      "Numeric_Minimum_Experience_Listings": null,
+      "CSE_Share_Percentage": 21.902654867256636,
+      "Early_Career_Share_Percentage": 20.13274336283186,
+      "CSE_Early_Career_Share_Percentage": 19.19191919191919,
+      "Exact_Vacancy_Coverage_Percentage": null,
+      "Numeric_Salary_Disclosure_Percentage": null,
+      "Comparable_Salary_Coverage_Percentage": null,
+      "Numeric_Experience_Coverage_Percentage": null,
+      "Strong_Fresher_Evidence_Percentage": null
+    },
+    {
+      "Period": "2026",
+      "Job_Listings": 314,
+      "CSE_Listings": 67,
+      "Dedicated_Computing_Listings": 64,
+      "High_Confidence_CSE_Listings": 54,
+      "Early_Career_Listings": 90,
+      "CSE_Early_Career_Listings": 25,
+      "Software_Listings": 28,
+      "SQA_Listings": 5,
+      "Data_Analytics_Listings": 5,
+      "AI_ML_Listings": 11,
+      "Three_Target_Career_Listings": 20,
+      "Four_Focus_Career_Listings": 46,
+      "Internship_Listings": 48,
+      "Trainee_Listings": 15,
+      "Junior_Entry_Listings": 23,
+      "Vacancy_Source_Listings": 314,
+      "Salary_Source_Listings": 314,
+      "Experience_Source_Listings": 314,
+      "Known_Exact_Vacancies": 1429,
+      "Known_Minimum_Vacancies": 1429,
+      "Exact_Vacancy_Listings": 310,
+      "Minimum_Vacancy_Listings": 310,
+      "Numeric_Salary_Listings": 166,
+      "Assumption_Comparable_Salary_Listings": 159,
+      "Strict_Monthly_Salary_Listings": 6,
+      "Strong_Fresher_Listings": 23,
+      "Potential_Fresher_Listings": 15,
+      "Numeric_Minimum_Experience_Listings": 74,
+      "CSE_Share_Percentage": 21.337579617834397,
+      "Early_Career_Share_Percentage": 28.662420382165603,
+      "CSE_Early_Career_Share_Percentage": 37.3134328358209,
+      "Exact_Vacancy_Coverage_Percentage": 98.72611464968153,
+      "Numeric_Salary_Disclosure_Percentage": 52.86624203821656,
+      "Comparable_Salary_Coverage_Percentage": 50.63694267515923,
+      "Numeric_Experience_Coverage_Percentage": 23.56687898089172,
+      "Strong_Fresher_Evidence_Percentage": 7.32484076433121
+    }
+  ],
+  "marginals": {
+    "Industry_Sector_ID_Final": [
+      {
+        "key": "SEC-01",
+        "label": "ICT & Technology",
+        "Job_Listings": 383
+      },
+      {
+        "key": "SEC-03",
+        "label": "Business & Professional Services",
+        "Job_Listings": 173
+      },
+      {
+        "key": "SEC-02",
+        "label": "Education & Training",
+        "Job_Listings": 159
+      },
+      {
+        "key": "SEC-05",
+        "label": "Textile & Apparel",
+        "Job_Listings": 52
+      },
+      {
+        "key": "SEC-16",
+        "label": "Diversified & Conglomerates",
+        "Job_Listings": 51
+      },
+      {
+        "key": "SEC-09",
+        "label": "Hospitality, Tourism & Food Services",
+        "Job_Listings": 41
+      },
+      {
+        "key": "SEC-10",
+        "label": "Real Estate & Construction",
+        "Job_Listings": 38
+      },
+      {
+        "key": "SEC-06",
+        "label": "Consumer Goods & Food",
+        "Job_Listings": 36
+      },
+      {
+        "key": "SEC-11",
+        "label": "Media, Marketing & Communications",
+        "Job_Listings": 33
+      },
+      {
+        "key": "SEC-14",
+        "label": "Commerce & Retail",
+        "Job_Listings": 23
+      },
+      {
+        "key": "SEC-04",
+        "label": "Manufacturing & Industrial",
+        "Job_Listings": 20
+      },
+      {
+        "key": "SEC-08",
+        "label": "Healthcare & Pharmaceuticals",
+        "Job_Listings": 16
+      },
+      {
+        "key": "SEC-12",
+        "label": "Agriculture & Livestock",
+        "Job_Listings": 16
+      },
+      {
+        "key": "SEC-07",
+        "label": "Banking & Financial Services",
+        "Job_Listings": 15
+      },
+      {
+        "key": "SEC-15",
+        "label": "NGO & Social Development",
+        "Job_Listings": 12
+      },
+      {
+        "key": "__other_grouped__",
+        "label": "Other grouped categories",
+        "Job_Listings": 8
+      }
+    ],
+    "Career_Category_ID_Final": [
+      {
+        "key": "CAR-01",
+        "label": "Software Engineering & Development",
+        "Job_Listings": 128
+      },
+      {
+        "key": "CAR-15",
+        "label": "Marketing & Communications",
+        "Job_Listings": 117
+      },
+      {
+        "key": "CAR-14",
+        "label": "Sales & Business Development",
+        "Job_Listings": 111
+      },
+      {
+        "key": "CAR-34",
+        "label": "Other & Unclassified",
+        "Job_Listings": 98
+      },
+      {
+        "key": "CAR-20",
+        "label": "Education & Student Services",
+        "Job_Listings": 77
+      },
+      {
+        "key": "CAR-16",
+        "label": "Creative Design & Media",
+        "Job_Listings": 64
+      },
+      {
+        "key": "CAR-33",
+        "label": "Multi-functional Roles",
+        "Job_Listings": 59
+      },
+      {
+        "key": "CAR-19",
+        "label": "Customer Service",
+        "Job_Listings": 58
+      },
+      {
+        "key": "CAR-17",
+        "label": "Finance & Accounting",
+        "Job_Listings": 41
+      },
+      {
+        "key": "CAR-18",
+        "label": "Human Resources",
+        "Job_Listings": 36
+      },
+      {
+        "key": "CAR-23",
+        "label": "Engineering & Manufacturing",
+        "Job_Listings": 34
+      },
+      {
+        "key": "CAR-27",
+        "label": "Project, Product & Business Management",
+        "Job_Listings": 27
+      },
+      {
+        "key": "CAR-25",
+        "label": "Hospitality & Travel",
+        "Job_Listings": 26
+      },
+      {
+        "key": "CAR-21",
+        "label": "Administration & Office Support",
+        "Job_Listings": 24
+      },
+      {
+        "key": "CAR-02",
+        "label": "Software Quality Assurance",
+        "Job_Listings": 21
+      },
+      {
+        "key": "CAR-26",
+        "label": "Legal, Compliance & Quality",
+        "Job_Listings": 17
+      },
+      {
+        "key": "CAR-30",
+        "label": "General Management & Training",
+        "Job_Listings": 17
+      },
+      {
+        "key": "CAR-22",
+        "label": "Supply Chain & Logistics",
+        "Job_Listings": 16
+      },
+      {
+        "key": "CAR-09",
+        "label": "IT Support & Infrastructure",
+        "Job_Listings": 15
+      },
+      {
+        "key": "CAR-10",
+        "label": "UI/UX Design",
+        "Job_Listings": 14
+      },
+      {
+        "key": "__other_grouped__",
+        "label": "Other grouped categories",
+        "Job_Listings": 14
+      },
+      {
+        "key": "CAR-13",
+        "label": "General Computing & IT",
+        "Job_Listings": 13
+      },
+      {
+        "key": "CAR-03",
+        "label": "Data Analytics & Business Intelligence",
+        "Job_Listings": 10
+      },
+      {
+        "key": "CAR-04",
+        "label": "AI & Machine Learning",
+        "Job_Listings": 9
+      },
+      {
+        "key": "CAR-24",
+        "label": "Healthcare & Life Sciences",
+        "Job_Listings": 7
+      },
+      {
+        "key": "CAR-06",
+        "label": "Networking & Telecommunications",
+        "Job_Listings": 6
+      },
+      {
+        "key": "CAR-07",
+        "label": "Cybersecurity",
+        "Job_Listings": 6
+      },
+      {
+        "key": "CAR-28",
+        "label": "Research & Development",
+        "Job_Listings": 6
+      },
+      {
+        "key": "CAR-29",
+        "label": "Business & Process Analysis",
+        "Job_Listings": 5
+      }
+    ],
+    "Career_Level_ID_Final": [
+      {
+        "key": "LVL-05",
+        "label": "Regular Professional Title",
+        "Job_Listings": 507
+      },
+      {
+        "key": "LVL-09",
+        "label": "Career Level Unspecified",
+        "Job_Listings": 155
+      },
+      {
+        "key": "LVL-01",
+        "label": "Internship",
+        "Job_Listings": 107
+      },
+      {
+        "key": "LVL-06",
+        "label": "Senior / Lead",
+        "Job_Listings": 58
+      },
+      {
+        "key": "LVL-07",
+        "label": "Managerial / Leadership",
+        "Job_Listings": 57
+      },
+      {
+        "key": "LVL-03",
+        "label": "Junior / Entry-level",
+        "Job_Listings": 55
+      },
+      {
+        "key": "LVL-08",
+        "label": "Multiple Career Levels",
+        "Job_Listings": 50
+      },
+      {
+        "key": "LVL-04",
+        "label": "Assistant / Associate",
+        "Job_Listings": 46
+      },
+      {
+        "key": "LVL-02",
+        "label": "Trainee",
+        "Job_Listings": 41
+      }
+    ]
+  },
+  "employer_scopes": {
+    "All observed years": {
+      "Participating_Employers": 242
+    },
+    "2023": {
+      "Participating_Employers": 85
+    },
+    "2024": {
+      "Participating_Employers": 119
+    },
+    "2026": {
+      "Participating_Employers": 85
+    }
+  },
+  "precomputed_tables": {
+    "historical_recruitment_overview": {
+      "row_count": 3,
+      "column_count": 6,
+      "columns": [
+        "Year",
+        "Job_Listings",
+        "Participating_Employers",
+        "Known_Exact_Vacancies",
+        "CSE_Listings",
+        "Early_Career_Listings"
+      ],
+      "rows": [
+        {
+          "Year": "2023",
+          "Job_Listings": 310,
+          "Participating_Employers": 85,
+          "Known_Exact_Vacancies": 1925,
+          "CSE_Listings": 72,
+          "Early_Career_Listings": 41
+        },
+        {
+          "Year": "2024",
+          "Job_Listings": 452,
+          "Participating_Employers": 119,
+          "Known_Exact_Vacancies": null,
+          "CSE_Listings": 99,
+          "Early_Career_Listings": 91
+        },
+        {
+          "Year": "2026",
+          "Job_Listings": 314,
+          "Participating_Employers": 85,
+          "Known_Exact_Vacancies": 1429,
+          "CSE_Listings": 67,
+          "Early_Career_Listings": 90
+        }
+      ]
+    },
+    "historical_employer_participation": {
+      "row_count": 4,
+      "column_count": 2,
+      "columns": [
+        "Period",
+        "Participating_Employers"
+      ],
+      "rows": [
+        {
+          "Period": "All observed years",
+          "Participating_Employers": 242
+        },
+        {
+          "Period": "2023",
+          "Participating_Employers": 85
+        },
+        {
+          "Period": "2024",
+          "Participating_Employers": 119
+        },
+        {
+          "Period": "2026",
+          "Participating_Employers": 85
+        }
+      ]
+    },
+    "industry_listing_distribution": {
+      "row_count": 16,
+      "column_count": 3,
+      "columns": [
+        "Category",
+        "Job_Listings",
+        "Share_Percentage"
+      ],
+      "rows": [
+        {
+          "Category": "ICT & Technology",
+          "Job_Listings": 383,
+          "Share_Percentage": 35.594795539033456
+        },
+        {
+          "Category": "Business & Professional Services",
+          "Job_Listings": 173,
+          "Share_Percentage": 16.07806691449814
+        },
+        {
+          "Category": "Education & Training",
+          "Job_Listings": 159,
+          "Share_Percentage": 14.776951672862454
+        },
+        {
+          "Category": "Textile & Apparel",
+          "Job_Listings": 52,
+          "Share_Percentage": 4.83271375464684
+        },
+        {
+          "Category": "Diversified & Conglomerates",
+          "Job_Listings": 51,
+          "Share_Percentage": 4.739776951672862
+        },
+        {
+          "Category": "Hospitality, Tourism & Food Services",
+          "Job_Listings": 41,
+          "Share_Percentage": 3.8104089219330852
+        },
+        {
+          "Category": "Real Estate & Construction",
+          "Job_Listings": 38,
+          "Share_Percentage": 3.5315985130111525
+        },
+        {
+          "Category": "Consumer Goods & Food",
+          "Job_Listings": 36,
+          "Share_Percentage": 3.3457249070631967
+        },
+        {
+          "Category": "Media, Marketing & Communications",
+          "Job_Listings": 33,
+          "Share_Percentage": 3.066914498141264
+        },
+        {
+          "Category": "Commerce & Retail",
+          "Job_Listings": 23,
+          "Share_Percentage": 2.137546468401487
+        },
+        {
+          "Category": "Manufacturing & Industrial",
+          "Job_Listings": 20,
+          "Share_Percentage": 1.858736059479554
+        },
+        {
+          "Category": "Healthcare & Pharmaceuticals",
+          "Job_Listings": 16,
+          "Share_Percentage": 1.486988847583643
+        },
+        {
+          "Category": "Agriculture & Livestock",
+          "Job_Listings": 16,
+          "Share_Percentage": 1.486988847583643
+        },
+        {
+          "Category": "Banking & Financial Services",
+          "Job_Listings": 15,
+          "Share_Percentage": 1.3940520446096654
+        },
+        {
+          "Category": "NGO & Social Development",
+          "Job_Listings": 12,
+          "Share_Percentage": 1.1152416356877324
+        },
+        {
+          "Category": "Other grouped categories",
+          "Job_Listings": 8,
+          "Share_Percentage": 0.7434944237918215
+        }
+      ]
+    },
+    "primary_career_listing_distribution": {
+      "row_count": 29,
+      "column_count": 3,
+      "columns": [
+        "Category",
+        "Job_Listings",
+        "Share_Percentage"
+      ],
+      "rows": [
+        {
+          "Category": "Software Engineering & Development",
+          "Job_Listings": 128,
+          "Share_Percentage": 11.895910780669144
+        },
+        {
+          "Category": "Marketing & Communications",
+          "Job_Listings": 117,
+          "Share_Percentage": 10.87360594795539
+        },
+        {
+          "Category": "Sales & Business Development",
+          "Job_Listings": 111,
+          "Share_Percentage": 10.315985130111525
+        },
+        {
+          "Category": "Other & Unclassified",
+          "Job_Listings": 98,
+          "Share_Percentage": 9.107806691449815
+        },
+        {
+          "Category": "Education & Student Services",
+          "Job_Listings": 77,
+          "Share_Percentage": 7.156133828996282
+        },
+        {
+          "Category": "Creative Design & Media",
+          "Job_Listings": 64,
+          "Share_Percentage": 5.947955390334572
+        },
+        {
+          "Category": "Multi-functional Roles",
+          "Job_Listings": 59,
+          "Share_Percentage": 5.4832713754646845
+        },
+        {
+          "Category": "Customer Service",
+          "Job_Listings": 58,
+          "Share_Percentage": 5.390334572490707
+        },
+        {
+          "Category": "Finance & Accounting",
+          "Job_Listings": 41,
+          "Share_Percentage": 3.8104089219330852
+        },
+        {
+          "Category": "Human Resources",
+          "Job_Listings": 36,
+          "Share_Percentage": 3.3457249070631967
+        },
+        {
+          "Category": "Engineering & Manufacturing",
+          "Job_Listings": 34,
+          "Share_Percentage": 3.1598513011152414
+        },
+        {
+          "Category": "Project, Product & Business Management",
+          "Job_Listings": 27,
+          "Share_Percentage": 2.509293680297398
+        },
+        {
+          "Category": "Hospitality & Travel",
+          "Job_Listings": 26,
+          "Share_Percentage": 2.41635687732342
+        },
+        {
+          "Category": "Administration & Office Support",
+          "Job_Listings": 24,
+          "Share_Percentage": 2.2304832713754648
+        },
+        {
+          "Category": "Software Quality Assurance",
+          "Job_Listings": 21,
+          "Share_Percentage": 1.9516728624535316
+        },
+        {
+          "Category": "Legal, Compliance & Quality",
+          "Job_Listings": 17,
+          "Share_Percentage": 1.5799256505576207
+        },
+        {
+          "Category": "General Management & Training",
+          "Job_Listings": 17,
+          "Share_Percentage": 1.5799256505576207
+        },
+        {
+          "Category": "Supply Chain & Logistics",
+          "Job_Listings": 16,
+          "Share_Percentage": 1.486988847583643
+        },
+        {
+          "Category": "IT Support & Infrastructure",
+          "Job_Listings": 15,
+          "Share_Percentage": 1.3940520446096654
+        },
+        {
+          "Category": "UI/UX Design",
+          "Job_Listings": 14,
+          "Share_Percentage": 1.3011152416356877
+        },
+        {
+          "Category": "Other grouped categories",
+          "Job_Listings": 14,
+          "Share_Percentage": 1.3011152416356877
+        },
+        {
+          "Category": "General Computing & IT",
+          "Job_Listings": 13,
+          "Share_Percentage": 1.20817843866171
+        },
+        {
+          "Category": "Data Analytics & Business Intelligence",
+          "Job_Listings": 10,
+          "Share_Percentage": 0.929368029739777
+        },
+        {
+          "Category": "AI & Machine Learning",
+          "Job_Listings": 9,
+          "Share_Percentage": 0.8364312267657992
+        },
+        {
+          "Category": "Healthcare & Life Sciences",
+          "Job_Listings": 7,
+          "Share_Percentage": 0.6505576208178439
+        },
+        {
+          "Category": "Networking & Telecommunications",
+          "Job_Listings": 6,
+          "Share_Percentage": 0.5576208178438662
+        },
+        {
+          "Category": "Cybersecurity",
+          "Job_Listings": 6,
+          "Share_Percentage": 0.5576208178438662
+        },
+        {
+          "Category": "Research & Development",
+          "Job_Listings": 6,
+          "Share_Percentage": 0.5576208178438662
+        },
+        {
+          "Category": "Business & Process Analysis",
+          "Job_Listings": 5,
+          "Share_Percentage": 0.4646840148698885
+        }
+      ]
+    },
+    "career_level_listing_distribution": {
+      "row_count": 9,
+      "column_count": 3,
+      "columns": [
+        "Category",
+        "Job_Listings",
+        "Share_Percentage"
+      ],
+      "rows": [
+        {
+          "Category": "Regular Professional Title",
+          "Job_Listings": 507,
+          "Share_Percentage": 47.11895910780669
+        },
+        {
+          "Category": "Career Level Unspecified",
+          "Job_Listings": 155,
+          "Share_Percentage": 14.405204460966543
+        },
+        {
+          "Category": "Internship",
+          "Job_Listings": 107,
+          "Share_Percentage": 9.944237918215613
+        },
+        {
+          "Category": "Senior / Lead",
+          "Job_Listings": 58,
+          "Share_Percentage": 5.390334572490707
+        },
+        {
+          "Category": "Managerial / Leadership",
+          "Job_Listings": 57,
+          "Share_Percentage": 5.297397769516729
+        },
+        {
+          "Category": "Junior / Entry-level",
+          "Job_Listings": 55,
+          "Share_Percentage": 5.111524163568773
+        },
+        {
+          "Category": "Multiple Career Levels",
+          "Job_Listings": 50,
+          "Share_Percentage": 4.646840148698884
+        },
+        {
+          "Category": "Assistant / Associate",
+          "Job_Listings": 46,
+          "Share_Percentage": 4.275092936802974
+        },
+        {
+          "Category": "Trainee",
+          "Job_Listings": 41,
+          "Share_Percentage": 3.8104089219330852
+        }
+      ]
+    },
+    "cse_opportunities_by_year": {
+      "row_count": 3,
+      "column_count": 5,
+      "columns": [
+        "Year",
+        "CSE_Listings",
+        "CSE_Share_Percentage",
+        "High_Confidence_CSE_Listings",
+        "CSE_Early_Career_Listings"
+      ],
+      "rows": [
+        {
+          "Year": "2023",
+          "CSE_Listings": 72,
+          "CSE_Share_Percentage": 23.225806451612904,
+          "High_Confidence_CSE_Listings": 55,
+          "CSE_Early_Career_Listings": 10
+        },
+        {
+          "Year": "2024",
+          "CSE_Listings": 99,
+          "CSE_Share_Percentage": 21.902654867256636,
+          "High_Confidence_CSE_Listings": 87,
+          "CSE_Early_Career_Listings": 19
+        },
+        {
+          "Year": "2026",
+          "CSE_Listings": 67,
+          "CSE_Share_Percentage": 21.337579617834397,
+          "High_Confidence_CSE_Listings": 54,
+          "CSE_Early_Career_Listings": 25
+        }
+      ]
+    },
+    "focus_career_comparison": {
+      "row_count": 4,
+      "column_count": 3,
+      "columns": [
+        "Career",
+        "Job_Listings",
+        "Membership"
+      ],
+      "rows": [
+        {
+          "Career": "Software Engineering",
+          "Job_Listings": 132,
+          "Membership": "Primary or additional"
+        },
+        {
+          "Career": "Software Quality Assurance",
+          "Job_Listings": 21,
+          "Membership": "Primary or additional"
+        },
+        {
+          "Career": "Data Analytics and BI",
+          "Job_Listings": 11,
+          "Membership": "Primary or additional"
+        },
+        {
+          "Career": "AI and Machine Learning",
+          "Job_Listings": 11,
+          "Membership": "Primary or additional"
+        }
+      ]
+    },
+    "early_career_opportunities": {
+      "row_count": 3,
+      "column_count": 5,
+      "columns": [
+        "Year",
+        "Early_Career_Listings",
+        "Internship_Listings",
+        "Trainee_Listings",
+        "Junior_Entry_Listings"
+      ],
+      "rows": [
+        {
+          "Year": "2023",
+          "Early_Career_Listings": 41,
+          "Internship_Listings": 14,
+          "Trainee_Listings": 9,
+          "Junior_Entry_Listings": 13
+        },
+        {
+          "Year": "2024",
+          "Early_Career_Listings": 91,
+          "Internship_Listings": 45,
+          "Trainee_Listings": 17,
+          "Junior_Entry_Listings": 19
+        },
+        {
+          "Year": "2026",
+          "Early_Career_Listings": 90,
+          "Internship_Listings": 48,
+          "Trainee_Listings": 15,
+          "Junior_Entry_Listings": 23
+        }
+      ]
+    },
+    "salary_disclosure_coverage": {
+      "row_count": 3,
+      "column_count": 4,
+      "columns": [
+        "Year",
+        "Source_Listings",
+        "Numeric_Salary_Listings",
+        "Disclosure_Percentage"
+      ],
+      "rows": [
+        {
+          "Year": "2023",
+          "Source_Listings": 310,
+          "Numeric_Salary_Listings": 109,
+          "Disclosure_Percentage": 35.16129032258065
+        },
+        {
+          "Year": "2024",
+          "Source_Listings": 0,
+          "Numeric_Salary_Listings": null,
+          "Disclosure_Percentage": null
+        },
+        {
+          "Year": "2026",
+          "Source_Listings": 314,
+          "Numeric_Salary_Listings": 166,
+          "Disclosure_Percentage": 52.86624203821656
+        }
+      ]
+    },
+    "vacancy_evidence_by_year": {
+      "row_count": 3,
+      "column_count": 4,
+      "columns": [
+        "Year",
+        "Known_Exact_Vacancies",
+        "Known_Minimum_Vacancies",
+        "Exact_Vacancy_Coverage_Percentage"
+      ],
+      "rows": [
+        {
+          "Year": "2023",
+          "Known_Exact_Vacancies": 1925,
+          "Known_Minimum_Vacancies": 1928,
+          "Exact_Vacancy_Coverage_Percentage": 97.74193548387096
+        },
+        {
+          "Year": "2024",
+          "Known_Exact_Vacancies": null,
+          "Known_Minimum_Vacancies": null,
+          "Exact_Vacancy_Coverage_Percentage": null
+        },
+        {
+          "Year": "2026",
+          "Known_Exact_Vacancies": 1429,
+          "Known_Minimum_Vacancies": 1429,
+          "Exact_Vacancy_Coverage_Percentage": 98.72611464968153
+        }
+      ]
+    },
+    "source_availability": {
+      "row_count": 3,
+      "column_count": 5,
+      "columns": [
+        "Year",
+        "Total_Listings",
+        "Vacancy_Source_Listings",
+        "Salary_Source_Listings",
+        "Experience_Source_Listings"
+      ],
+      "rows": [
+        {
+          "Year": "2023",
+          "Total_Listings": 310,
+          "Vacancy_Source_Listings": 310,
+          "Salary_Source_Listings": 310,
+          "Experience_Source_Listings": 0
+        },
+        {
+          "Year": "2024",
+          "Total_Listings": 452,
+          "Vacancy_Source_Listings": 0,
+          "Salary_Source_Listings": 0,
+          "Experience_Source_Listings": 0
+        },
+        {
+          "Year": "2026",
+          "Total_Listings": 314,
+          "Vacancy_Source_Listings": 314,
+          "Salary_Source_Listings": 314,
+          "Experience_Source_Listings": 314
+        }
+      ]
+    }
+  },
+  "filter_options": {
+    "Year": [
+      {
+        "value": "2023",
+        "label": "2023"
+      },
+      {
+        "value": "2024",
+        "label": "2024"
+      },
+      {
+        "value": "2026",
+        "label": "2026"
+      }
+    ],
+    "Industry_Sector_ID_Final": [
+      {
+        "value": "SEC-01",
+        "label": "ICT & Technology"
+      },
+      {
+        "value": "SEC-03",
+        "label": "Business & Professional Services"
+      },
+      {
+        "value": "SEC-02",
+        "label": "Education & Training"
+      },
+      {
+        "value": "SEC-05",
+        "label": "Textile & Apparel"
+      },
+      {
+        "value": "SEC-16",
+        "label": "Diversified & Conglomerates"
+      },
+      {
+        "value": "SEC-09",
+        "label": "Hospitality, Tourism & Food Services"
+      },
+      {
+        "value": "SEC-10",
+        "label": "Real Estate & Construction"
+      },
+      {
+        "value": "SEC-06",
+        "label": "Consumer Goods & Food"
+      },
+      {
+        "value": "SEC-11",
+        "label": "Media, Marketing & Communications"
+      },
+      {
+        "value": "SEC-14",
+        "label": "Commerce & Retail"
+      },
+      {
+        "value": "SEC-04",
+        "label": "Manufacturing & Industrial"
+      },
+      {
+        "value": "SEC-08",
+        "label": "Healthcare & Pharmaceuticals"
+      },
+      {
+        "value": "SEC-12",
+        "label": "Agriculture & Livestock"
+      },
+      {
+        "value": "SEC-07",
+        "label": "Banking & Financial Services"
+      },
+      {
+        "value": "SEC-15",
+        "label": "NGO & Social Development"
+      },
+      {
+        "value": "__other_grouped__",
+        "label": "Other grouped categories"
+      }
+    ],
+    "Career_Category_ID_Final": [
+      {
+        "value": "CAR-01",
+        "label": "Software Engineering & Development"
+      },
+      {
+        "value": "CAR-15",
+        "label": "Marketing & Communications"
+      },
+      {
+        "value": "CAR-14",
+        "label": "Sales & Business Development"
+      },
+      {
+        "value": "CAR-34",
+        "label": "Other & Unclassified"
+      },
+      {
+        "value": "CAR-20",
+        "label": "Education & Student Services"
+      },
+      {
+        "value": "CAR-16",
+        "label": "Creative Design & Media"
+      },
+      {
+        "value": "CAR-33",
+        "label": "Multi-functional Roles"
+      },
+      {
+        "value": "CAR-19",
+        "label": "Customer Service"
+      },
+      {
+        "value": "CAR-17",
+        "label": "Finance & Accounting"
+      },
+      {
+        "value": "CAR-18",
+        "label": "Human Resources"
+      },
+      {
+        "value": "CAR-23",
+        "label": "Engineering & Manufacturing"
+      },
+      {
+        "value": "CAR-27",
+        "label": "Project, Product & Business Management"
+      },
+      {
+        "value": "CAR-25",
+        "label": "Hospitality & Travel"
+      },
+      {
+        "value": "CAR-21",
+        "label": "Administration & Office Support"
+      },
+      {
+        "value": "CAR-02",
+        "label": "Software Quality Assurance"
+      },
+      {
+        "value": "CAR-26",
+        "label": "Legal, Compliance & Quality"
+      },
+      {
+        "value": "CAR-30",
+        "label": "General Management & Training"
+      },
+      {
+        "value": "CAR-22",
+        "label": "Supply Chain & Logistics"
+      },
+      {
+        "value": "CAR-09",
+        "label": "IT Support & Infrastructure"
+      },
+      {
+        "value": "CAR-10",
+        "label": "UI/UX Design"
+      },
+      {
+        "value": "__other_grouped__",
+        "label": "Other grouped categories"
+      },
+      {
+        "value": "CAR-13",
+        "label": "General Computing & IT"
+      },
+      {
+        "value": "CAR-03",
+        "label": "Data Analytics & Business Intelligence"
+      },
+      {
+        "value": "CAR-04",
+        "label": "AI & Machine Learning"
+      },
+      {
+        "value": "CAR-24",
+        "label": "Healthcare & Life Sciences"
+      },
+      {
+        "value": "CAR-06",
+        "label": "Networking & Telecommunications"
+      },
+      {
+        "value": "CAR-07",
+        "label": "Cybersecurity"
+      },
+      {
+        "value": "CAR-28",
+        "label": "Research & Development"
+      },
+      {
+        "value": "CAR-29",
+        "label": "Business & Process Analysis"
+      }
+    ],
+    "Career_Level_ID_Final": [
+      {
+        "value": "LVL-05",
+        "label": "Regular Professional Title"
+      },
+      {
+        "value": "LVL-09",
+        "label": "Career Level Unspecified"
+      },
+      {
+        "value": "LVL-01",
+        "label": "Internship"
+      },
+      {
+        "value": "LVL-06",
+        "label": "Senior / Lead"
+      },
+      {
+        "value": "LVL-07",
+        "label": "Managerial / Leadership"
+      },
+      {
+        "value": "LVL-03",
+        "label": "Junior / Entry-level"
+      },
+      {
+        "value": "LVL-08",
+        "label": "Multiple Career Levels"
+      },
+      {
+        "value": "LVL-04",
+        "label": "Assistant / Associate"
+      },
+      {
+        "value": "LVL-02",
+        "label": "Trainee"
+      }
+    ]
+  },
+  "metric_fields": [
+    "Job_Listings",
+    "CSE_Listings",
+    "Dedicated_Computing_Listings",
+    "High_Confidence_CSE_Listings",
+    "Early_Career_Listings",
+    "CSE_Early_Career_Listings",
+    "Software_Listings",
+    "SQA_Listings",
+    "Data_Analytics_Listings",
+    "AI_ML_Listings",
+    "Three_Target_Career_Listings",
+    "Four_Focus_Career_Listings",
+    "Internship_Listings",
+    "Trainee_Listings",
+    "Junior_Entry_Listings",
+    "Vacancy_Source_Listings",
+    "Salary_Source_Listings",
+    "Experience_Source_Listings",
+    "Known_Exact_Vacancies",
+    "Known_Minimum_Vacancies",
+    "Exact_Vacancy_Listings",
+    "Minimum_Vacancy_Listings",
+    "Numeric_Salary_Listings",
+    "Assumption_Comparable_Salary_Listings",
+    "Strict_Monthly_Salary_Listings",
+    "Strong_Fresher_Listings",
+    "Potential_Fresher_Listings",
+    "Numeric_Minimum_Experience_Listings",
+    "CSE_Share_Percentage",
+    "Early_Career_Share_Percentage",
+    "CSE_Early_Career_Share_Percentage",
+    "Exact_Vacancy_Coverage_Percentage",
+    "Numeric_Salary_Disclosure_Percentage",
+    "Comparable_Salary_Coverage_Percentage",
+    "Numeric_Experience_Coverage_Percentage",
+    "Strong_Fresher_Evidence_Percentage"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "Project": "DIU Job Utsob Analytics",
+  "Prepared_UTC": "2026-11-28T03:02:00.783833+00:00",
+  "Release_Status": "Candidate",
+  "Public_Release_Approved": false,
+  "Source_Redistribution_Permission_Verified": false,
+  "Internal_Browser_Tests_Passed": 55,
+  "Public_Browser_Tests_Passed": 35,
+  "Last_Recorded_Security_Audit_Findings": 0,
+  "Aggregate_Tables": 11,
+  "Aggregate_Visualizations": 6,
+  "Public_Notebook_Execution": "PASSED",
+  "Original_Notebook_Included": false,
+  "Deployment_Mode": "Manual",
+  "Deployment_Performed": false,
+  "Candidate_Source_SHA256": "99a53776e2f654ac6ad427636c0aefc87b1355a48c59c0cfa7085b26ac392ec1"
+}
