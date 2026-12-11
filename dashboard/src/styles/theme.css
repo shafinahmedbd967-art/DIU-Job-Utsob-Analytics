@@ -1,30 +1,48 @@
+/*
+ * Design tokens for DIU Job Utsob Analytics.
+ * Change colours and fonts here; every other style reads from these.
+ * Chart colours live in components/AdvancedChart.tsx and
+ * DashboardRelease.tsx (palette) — keep them in sync with --chart-*.
+ */
+
 :root {
     color-scheme: light;
 
-    --page: #F7F9FC;
-    --canvas: #FFFFFF;
+    /* Surfaces */
+    --paper: #F1F2EE;          /* page background, cool chalk */
+    --surface: #FFFFFF;        /* panels */
+    --sunk: #E8EAE3;           /* inputs, tracks */
 
-    --tint-blue: #EEF4FF;
-    --tint-mint: #EEF8F4;
-    --tint-pearl: #F6F4FF;
-    --tint-sand: #FFF8EF;
+    /* Text */
+    --ink: #161B2E;
+    --graphite: #5B6173;
+    --faint: #8A8F9C;
 
-    --ink: #172033;
-    --secondary: #51607A;
-    --muted: #7B879C;
+    /* Lines */
+    --rule: #E3E4DE;
+    --rule-strong: #C9CCC2;
 
-    --border: #E6EBF2;
+    /* Brand */
+    --indigo: #1F2A55;         /* sidebar, primary data colour */
+    --indigo-deep: #161E40;
+    --marigold: #E89B0C;       /* festival accent: garland, highlights */
+    --marigold-soft: #FCEFD2;
+    --teal: #0E7C74;           /* links, focus, active controls */
+    --teal-soft: #DDEFEC;
 
-    --primary: #4C6FFF;
-    --primary-hover: #3F60EB;
-    --teal: #18A999;
-    --violet: #8B5CF6;
+    /* Charts */
+    --chart-1: #1F2A55;
+    --chart-2: #E89B0C;
+    --chart-3: #0E7C74;
+    --chart-4: #8A4F7D;
 
-    --radius: 20px;
-    --button-radius: 14px;
-    --motion: 220ms;
-    --motion-slow: 320ms;
+    /* Type */
+    --font-display: 'Bricolage Grotesque Variable', 'Segoe UI', system-ui, sans-serif;
+    --font-body: 'Instrument Sans Variable', 'Segoe UI', system-ui, sans-serif;
+
+    /* Shape and motion */
+    --radius-panel: 6px;
+    --radius-control: 8px;
     --ease: cubic-bezier(0.22, 1, 0.36, 1);
-
-    --font: Inter, Manrope, system-ui, sans-serif;
+    --motion: 200ms;
 }

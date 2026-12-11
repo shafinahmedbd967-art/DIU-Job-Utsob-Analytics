@@ -4,7 +4,7 @@ import { useMemo, useState, useEffect, useRef } from 'react';
 import {
     LayoutDashboard, Building2, Layers3, BriefcaseBusiness,
     Code2, Target, GraduationCap, Wallet, ChartNoAxesCombined,
-    ShieldCheck, ArrowUpRight, Menu, X, Info, ChevronDown,
+    ShieldCheck, ArrowDown, Menu, X, Info, ChevronDown,
     ChevronLeft, ChevronRight, Search, SlidersHorizontal
 } from 'lucide-react';
 
@@ -38,11 +38,12 @@ const focusFields = [
     ['AI_ML_Listings', 'AI & Machine Learning']
 ];
 
+// Focus career colours. Keep in sync with --chart-* in styles/theme.css
 const palette = [
-    '#4C6FFF',
-    '#18A999',
-    '#8B5CF6',
-    '#E7A93B'
+    '#1F2A55',
+    '#E89B0C',
+    '#0E7C74',
+    '#8A4F7D'
 ];
 
 function labelFor(dimension: FilterField, value: string) {
@@ -68,8 +69,12 @@ function AnimatedValue({
     value: MetricValue | undefined;
     metric: string;
 }) {
-    const [shown, setShown] = useState(value);
-    const previous = useRef(value);
+    const [shown, setShown] = useState<MetricValue | undefined>(
+        value == null ? value : 0
+    );
+    const previous = useRef<MetricValue | undefined>(
+        value == null ? value : 0
+    );
 
     useEffect(() => {
         if (
@@ -84,20 +89,23 @@ function AnimatedValue({
             return;
         }
 
-        const from = previous.current;
+        const from = Number(previous.current);
         const start = performance.now();
+        // first reveal is slower, later filter changes are quick
+        const duration = from === 0 ? 1100 : 380;
 
         let frame = 0;
 
         function animate(now: number) {
             const progress = Math.min(
-                1, (now - start) / 350
+                1, (now - start) / duration
             );
 
             const eased = 1 - Math.pow(1 - progress, 3);
 
-            const next = from +
-                (Number(value) - from) * eased;
+            const next = progress < 1
+                ? from + (Number(value) - from) * eased
+                : Number(value);
 
             previous.current = next;
             setShown(next);
@@ -113,30 +121,32 @@ function AnimatedValue({
 
     }, [value]);
 
-    return <>{metricText(metric, shown)}</>;
+    const display =
+        typeof shown === 'number' &&
+        shown !== value &&
+        !metric.endsWith('_Percentage')
+            ? Math.round(shown)
+            : shown;
+
+    return <>{metricText(metric, display)}</>;
 }
 
 function Brand() {
     return (
         <div className="brand">
-            <div className="brand-symbol">
-                <svg width="28" height="28"
-                    viewBox="0 0 32 32"
-                    aria-hidden="true">
-                    <rect x="5" y="16" width="5"
-                        height="11" rx="1.5" fill="white" />
-                    <rect x="13" y="9" width="5"
-                        height="18" rx="1.5" fill="#B9C8FF" />
-                    <rect x="21" y="4" width="5"
-                        height="23" rx="1.5" fill="white" />
+            <div className="brand-symbol" aria-hidden="true">
+                <svg width="34" height="34" viewBox="0 0 34 34">
+                    <circle cx="17" cy="17" r="16" fill="#E89B0C" />
+                    <circle cx="17" cy="17" r="10.5" fill="none"
+                        stroke="#1F2A55" strokeWidth="2"
+                        strokeDasharray="3 2.6" />
+                    <circle cx="17" cy="17" r="4.5" fill="#1F2A55" />
                 </svg>
             </div>
             <div>
-                <div className="brand-name">
-                    Utsob / Insights
-                </div>
+                <div className="brand-name">Job Utsob Analytics</div>
                 <div className="brand-subtitle">
-                    RECRUITMENT INTELLIGENCE
+                    DIU recruitment data, 2023–2026
                 </div>
             </div>
         </div>
@@ -620,7 +630,7 @@ export default function DashboardApp() {
 
                 <nav aria-label="Dashboard navigation">
                     <div className="nav-label">
-                        Explore data
+                        Sections
                     </div>
 
                     {sections.map((item, index) => {
@@ -651,11 +661,18 @@ export default function DashboardApp() {
                 </nav>
 
                 <div className="sidebar-footer">
-                    <strong>DIU Job Utsob Analytics</strong>
-                    <br />
-                    Independent portfolio project
-                    <br />
-                    Portfolio edition · v1.0 candidate
+                    <span className="built-by">Built by</span>
+                    <strong>Shafin Ahmed</strong>
+                    <div className="footer-links">
+                        <a href="https://www.linkedin.com/in/shafin-ahmed-cse2305184/"
+                            target="_blank" rel="noreferrer">
+                            LinkedIn
+                        </a>
+                        <a href="https://github.com/shafinahmedbd967-art/DIU-Job-Utsob-Analytics"
+                            target="_blank" rel="noreferrer">
+                            Source code
+                        </a>
+                    </div>
                 </div>
 
             </aside>
@@ -701,21 +718,32 @@ export default function DashboardApp() {
                     <section className="hero-header enter"
                         key={'hero-' + active}>
 
-                        <div>
+                        <div className="hero-copy">
 
-                            <div className="eyebrow">
-                                {String(
-                                    sections.indexOf(section) + 1
-                                ).padStart(2, '0')}
-                                {' / '}
-                                {section.title}
-                            </div>
-
-                            <h1>{section.heading}</h1>
+                            <h1 aria-label={section.heading}>
+                                {section.heading.split(' ').map(
+                                    (word, index) => (
+                                        <span
+                                            className="word"
+                                            aria-hidden="true"
+                                            key={index}
+                                        >
+                                            <span style={{
+                                                animationDelay:
+                                                    index * 70 + 'ms'
+                                            }}>
+                                                {word}
+                                            </span>
+                                        </span>
+                                    )
+                                )}
+                            </h1>
 
                             <p>{section.description}</p>
 
                         </div>
+
+                        <div className="garland" aria-hidden="true" />
 
                         <button
                             className="button button-primary"
@@ -727,8 +755,8 @@ export default function DashboardApp() {
                                 })
                             }
                         >
-                            Explore analytics
-                            <ArrowUpRight size={16} />
+                            Jump to the numbers
+                            <ArrowDown size={16} />
                         </button>
 
                     </section>
@@ -744,8 +772,8 @@ export default function DashboardApp() {
                             ? 'Single-dimension aggregate view'
                             : 'All observed events'
                         }
-                        {' · '}
-                        2025 source unavailable
+                        {', '}
+                        no source for 2025
                     </div>
 
                     <section
@@ -754,6 +782,8 @@ export default function DashboardApp() {
                         key={active}
                         aria-label="Section analytics"
                     >
+
+                        <div className="kpi-strip">
 
                         {section.metrics.map(
                             ([metric, label], index) => (
@@ -825,6 +855,8 @@ export default function DashboardApp() {
                             </article>
                         )}
 
+                        </div>
+
                         <AdvancedChart
                             title={section.chartTitle}
                             records={bars}
@@ -861,10 +893,9 @@ export default function DashboardApp() {
                     </div>
 
                     <footer className="page-footer">
-                        Utsob / Insights · DIU Job Utsob Analytics
-                        <br />
-                        Independent analytical portfolio.
-                        Aggregate portfolio edition. Publication review pending.
+                        DIU Job Utsob Analytics is an independent
+                        portfolio project by Shafin Ahmed. It is not
+                        an official university publication.
                     </footer>
 
                 </main>

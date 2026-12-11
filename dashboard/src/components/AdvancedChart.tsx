@@ -40,16 +40,21 @@ type Props = {
     note?: string;
 };
 
+// Chart palette. Keep in sync with --chart-* in styles/theme.css
 const colors = [
-    '#4C6FFF',
-    '#18A999',
-    '#8B5CF6',
-    '#E7A93B',
-    '#7296B8',
-    '#D98591',
-    '#9CAAC4',
-    '#78B8A7'
+    '#1F2A55',
+    '#E89B0C',
+    '#0E7C74',
+    '#8A4F7D',
+    '#6F8FB0',
+    '#B9C46A',
+    '#A3A8B4',
+    '#D9764A'
 ];
+
+const ink = '#161B2E';
+const graphite = '#5B6173';
+const rule = '#E3E4DE';
 
 type Mode = 'bar' | 'column' | 'donut';
 
@@ -135,13 +140,14 @@ export default function AdvancedChart({
 
         const base = {
             animation: !reducedMotion,
-            animationDuration: 450,
+            animationDuration: 700,
+            animationEasing: 'cubicOut' as const,
             animationDurationUpdate: 350,
             color: colors,
             aria: { enabled: true },
             textStyle: {
-                fontFamily: 'Inter, system-ui, sans-serif',
-                color: '#51607A',
+                fontFamily: "'Instrument Sans Variable', system-ui, sans-serif",
+                color: graphite,
                 fontSize: 11
             },
             tooltip: {
@@ -149,15 +155,15 @@ export default function AdvancedChart({
                     ? 'item'
                     : 'axis',
                 backgroundColor: '#FFFFFF',
-                borderColor: '#E6EBF2',
+                borderColor: rule,
                 borderWidth: 1,
                 textStyle: {
-                    color: '#172033',
+                    color: ink,
                     fontSize: 12
                 },
                 extraCssText:
-                    'border-radius:12px;' +
-                    'box-shadow:0 10px 30px #17203315;',
+                    'border-radius:6px;' +
+                    'box-shadow:0 8px 24px rgba(22,27,46,.12);',
                 confine: true
             }
         };
@@ -219,7 +225,7 @@ export default function AdvancedChart({
                 axisLine: { show: false },
                 axisTick: { show: false },
                 axisLabel: {
-                    color: '#51607A',
+                    color: graphite,
                     fontSize: 10,
                     interval: 0,
                     width: vertical ? 85 : 155,
@@ -238,7 +244,7 @@ export default function AdvancedChart({
                 axisTick: { show: false },
                 splitLine: {
                     lineStyle: {
-                        color: '#E6EBF2',
+                        color: rule,
                         type: 'dashed'
                     }
                 }
@@ -278,8 +284,8 @@ export default function AdvancedChart({
                                     colors[index % colors.length],
 
                                 borderRadius: vertical
-                                    ? [7, 7, 0, 0]
-                                    : [0, 7, 7, 0]
+                                    ? [3, 3, 0, 0]
+                                    : [0, 3, 3, 0]
                             }
                         })
                     ),
@@ -289,14 +295,14 @@ export default function AdvancedChart({
                         position: vertical
                             ? 'top'
                             : 'right',
-                        color: '#172033',
+                        color: ink,
                         fontSize: 11
                     },
 
                     emphasis: {
                         itemStyle: {
                             shadowBlur: 12,
-                            shadowColor: '#17203320'
+                            shadowColor: 'rgba(22,27,46,.18)'
                         }
                     }
                 }]

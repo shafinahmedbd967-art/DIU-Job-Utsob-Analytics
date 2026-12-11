@@ -6,7 +6,6 @@ import {
     type FilterField
 } from '../data/engine';
 
-import './filters.css';
 
 const fields: {
     key: FilterField;
@@ -48,7 +47,7 @@ export default function GlobalFilters({
 
                 <span>
                     <SlidersHorizontal size={17} />
-                    Explore published aggregate scopes
+                    Filter the data
                 </span>
 
                 <button
@@ -121,8 +120,8 @@ export default function GlobalFilters({
                 aria-live="polite"
             >
                 {activeCount === 0
-                    ? 'Showing all observed records. Choose one filter at a time.'
-                    : 'Single-dimension aggregate selection. Other filters have been reset.'
+                    ? 'Showing every listing. Pick one filter at a time.'
+                    : 'One filter is active. Choosing another one resets it.'
                 }
             </div>
 
